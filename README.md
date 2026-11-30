@@ -12,9 +12,9 @@ The problem statements belong to CSES, so the tables link to them instead of cop
 g++ -std=c++23 main.cpp -o main
 ```
 
-## Progress: 13 / 400
+## Progress: 14 / 400
 
-### Introductory Problems (13 / 24)
+### Introductory Problems (14 / 24)
 
 | Problem | Solution |
 |---|---|
@@ -31,3 +31,4 @@ g++ -std=c++23 main.cpp -o main
 | [Coin Piles](https://cses.fi/problemset/task/1754) | [main.cpp](01-introductory/1754-coin-piles/main.cpp) |
 | [Palindrome Reorder](https://cses.fi/problemset/task/1755) | [main.cpp](01-introductory/1755-palindrome-reorder/main.cpp) |
 | [Gray Code](https://cses.fi/problemset/task/2205) | [main.cpp](01-introductory/2205-gray-code/main.cpp) |
+| [Tower of Hanoi](https://cses.fi/problemset/task/2165) | [main.cpp](01-introductory/2165-tower-of-hanoi/main.cpp) |
