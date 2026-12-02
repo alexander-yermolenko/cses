@@ -12,9 +12,9 @@ The problem statements belong to CSES, so the tables link to them instead of cop
 g++ -std=c++23 main.cpp -o main
 ```
 
-## Progress: 16 / 400
+## Progress: 17 / 400
 
-### Introductory Problems (16 / 24)
+### Introductory Problems (17 / 24)
 
 | Problem | Solution |
 |---|---|
@@ -34,3 +34,4 @@ g++ -std=c++23 main.cpp -o main
 | [Tower of Hanoi](https://cses.fi/problemset/task/2165) | [main.cpp](01-introductory/2165-tower-of-hanoi/main.cpp) |
 | [Creating Strings](https://cses.fi/problemset/task/1622) | [main.cpp](01-introductory/1622-creating-strings/main.cpp) |
 | [Apple Division](https://cses.fi/problemset/task/1623) | [main.cpp](01-introductory/1623-apple-division/main.cpp) |
+| [Chessboard and Queens](https://cses.fi/problemset/task/1624) | [main.cpp](01-introductory/1624-chessboard-and-queens/main.cpp) |
