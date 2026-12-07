@@ -12,9 +12,9 @@ The problem statements belong to CSES, so the tables link to them instead of cop
 g++ -std=c++23 main.cpp -o main
 ```
 
-## Progress: 19 / 400
+## Progress: 20 / 400
 
-### Introductory Problems (19 / 24)
+### Introductory Problems (20 / 24)
 
 | Problem | Solution |
 |---|---|
@@ -37,3 +37,4 @@ g++ -std=c++23 main.cpp -o main
 | [Chessboard and Queens](https://cses.fi/problemset/task/1624) | [main.cpp](01-introductory/1624-chessboard-and-queens/main.cpp) |
 | [Raab Game I](https://cses.fi/problemset/task/3399) | [main.cpp](01-introductory/3399-raab-game-i/main.cpp) |
 | [Mex Grid Construction](https://cses.fi/problemset/task/3419) | [main.cpp](01-introductory/3419-mex-grid-construction/main.cpp) |
+| [Knight Moves Grid](https://cses.fi/problemset/task/3217) | [main.cpp](01-introductory/3217-knight-moves-grid/main.cpp) |
