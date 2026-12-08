@@ -12,9 +12,9 @@ The problem statements belong to CSES, so the tables link to them instead of cop
 g++ -std=c++23 main.cpp -o main
 ```
 
-## Progress: 21 / 400
+## Progress: 22 / 400
 
-### Introductory Problems (21 / 24)
+### Introductory Problems (22 / 24)
 
 | Problem | Solution |
 |---|---|
@@ -39,3 +39,4 @@ g++ -std=c++23 main.cpp -o main
 | [Mex Grid Construction](https://cses.fi/problemset/task/3419) | [main.cpp](01-introductory/3419-mex-grid-construction/main.cpp) |
 | [Knight Moves Grid](https://cses.fi/problemset/task/3217) | [main.cpp](01-introductory/3217-knight-moves-grid/main.cpp) |
 | [Grid Coloring I](https://cses.fi/problemset/task/3311) | [main.cpp](01-introductory/3311-grid-coloring-i/main.cpp) |
+| [Digit Queries](https://cses.fi/problemset/task/2431) | [main.cpp](01-introductory/2431-digit-queries/main.cpp) |
