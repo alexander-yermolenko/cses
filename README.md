@@ -12,9 +12,9 @@ The problem statements belong to CSES, so the tables link to them instead of cop
 g++ -std=c++23 main.cpp -o main
 ```
 
-## Progress: 23 / 400
+## Progress: 24 / 400
 
-### Introductory Problems (23 / 24)
+### Introductory Problems (24 / 24)
 
 | Problem | Solution |
 |---|---|
@@ -41,3 +41,4 @@ g++ -std=c++23 main.cpp -o main
 | [Grid Coloring I](https://cses.fi/problemset/task/3311) | [main.cpp](01-introductory/3311-grid-coloring-i/main.cpp) |
 | [Digit Queries](https://cses.fi/problemset/task/2431) | [main.cpp](01-introductory/2431-digit-queries/main.cpp) |
 | [String Reorder](https://cses.fi/problemset/task/1743) | [main.cpp](01-introductory/1743-string-reorder/main.cpp) |
+| [Grid Path Description](https://cses.fi/problemset/task/1625) | [main.cpp](01-introductory/1625-grid-path-description/main.cpp) |
