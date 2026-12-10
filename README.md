@@ -12,7 +12,7 @@ The problem statements belong to CSES, so the tables link to them instead of cop
 g++ -std=c++23 main.cpp -o main
 ```
 
-## Progress: 24 / 400
+## Progress: 25 / 400
 
 ### Introductory Problems (24 / 24)
 
@@ -42,3 +42,9 @@ g++ -std=c++23 main.cpp -o main
 | [Digit Queries](https://cses.fi/problemset/task/2431) | [main.cpp](01-introductory/2431-digit-queries/main.cpp) |
 | [String Reorder](https://cses.fi/problemset/task/1743) | [main.cpp](01-introductory/1743-string-reorder/main.cpp) |
 | [Grid Path Description](https://cses.fi/problemset/task/1625) | [main.cpp](01-introductory/1625-grid-path-description/main.cpp) |
+
+### Sorting and Searching (1 / 35)
+
+| Problem | Solution |
+|---|---|
+| [Distinct Numbers](https://cses.fi/problemset/task/1621) | [main.cpp](02-sorting-and-searching/1621-distinct-numbers/main.cpp) |
