@@ -12,7 +12,7 @@ The problem statements belong to CSES, so the tables link to them instead of cop
 g++ -std=c++23 main.cpp -o main
 ```
 
-## Progress: 28 / 400
+## Progress: 29 / 400
 
 ### Introductory Problems (24 / 24)
 
@@ -51,3 +51,4 @@ g++ -std=c++23 main.cpp -o main
 | [Apartments](https://cses.fi/problemset/task/1084) | [main.cpp](02-sorting-and-searching/1084-apartments/main.cpp) |
 | [Ferris Wheel](https://cses.fi/problemset/task/1090) | [main.cpp](02-sorting-and-searching/1090-ferris-wheel/main.cpp) |
 | [Concert Tickets](https://cses.fi/problemset/task/1091) | [main.cpp](02-sorting-and-searching/1091-concert-tickets/main.cpp) |
+| [Restaurant Customers](https://cses.fi/problemset/task/1619) | [main.cpp](02-sorting-and-searching/1619-restaurant-customers/main.cpp) |
