@@ -12,7 +12,7 @@ The problem statements belong to CSES, so the tables link to them instead of cop
 g++ -std=c++23 main.cpp -o main
 ```
 
-## Progress: 31 / 400
+## Progress: 32 / 400
 
 ### Introductory Problems (24 / 24)
 
@@ -43,7 +43,7 @@ g++ -std=c++23 main.cpp -o main
 | [String Reorder](https://cses.fi/problemset/task/1743) | [main.cpp](01-introductory/1743-string-reorder/main.cpp) |
 | [Grid Path Description](https://cses.fi/problemset/task/1625) | [main.cpp](01-introductory/1625-grid-path-description/main.cpp) |
 
-### Sorting and Searching (7 / 35)
+### Sorting and Searching (8 / 35)
 
 | Problem | Solution |
 |---|---|
@@ -54,3 +54,4 @@ g++ -std=c++23 main.cpp -o main
 | [Restaurant Customers](https://cses.fi/problemset/task/1619) | [main.cpp](02-sorting-and-searching/1619-restaurant-customers/main.cpp) |
 | [Movie Festival](https://cses.fi/problemset/task/1629) | [main.cpp](02-sorting-and-searching/1629-movie-festival/main.cpp) |
 | [Sum of Two Values](https://cses.fi/problemset/task/1640) | [main.cpp](02-sorting-and-searching/1640-sum-of-two-values/main.cpp) |
+| [Maximum Subarray Sum](https://cses.fi/problemset/task/1643) | [main.cpp](02-sorting-and-searching/1643-maximum-subarray-sum/main.cpp) |
