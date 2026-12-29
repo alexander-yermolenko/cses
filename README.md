@@ -12,7 +12,7 @@ The problem statements belong to CSES, so the tables link to them instead of cop
 g++ -std=c++23 main.cpp -o main
 ```
 
-## Progress: 36 / 400
+## Progress: 37 / 400
 
 ### Introductory Problems (24 / 24)
 
@@ -43,7 +43,7 @@ g++ -std=c++23 main.cpp -o main
 | [String Reorder](https://cses.fi/problemset/task/1743) | [main.cpp](01-introductory/1743-string-reorder/main.cpp) |
 | [Grid Path Description](https://cses.fi/problemset/task/1625) | [main.cpp](01-introductory/1625-grid-path-description/main.cpp) |
 
-### Sorting and Searching (12 / 35)
+### Sorting and Searching (13 / 35)
 
 | Problem | Solution |
 |---|---|
@@ -59,3 +59,4 @@ g++ -std=c++23 main.cpp -o main
 | [Missing Coin Sum](https://cses.fi/problemset/task/2183) | [main.cpp](02-sorting-and-searching/2183-missing-coin-sum/main.cpp) |
 | [Collecting Numbers](https://cses.fi/problemset/task/2216) | [main.cpp](02-sorting-and-searching/2216-collecting-numbers/main.cpp) |
 | [Collecting Numbers II](https://cses.fi/problemset/task/2217) | [main.cpp](02-sorting-and-searching/2217-collecting-numbers-ii/main.cpp) |
+| [Playlist](https://cses.fi/problemset/task/1141) | [main.cpp](02-sorting-and-searching/1141-playlist/main.cpp) |
